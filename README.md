@@ -53,6 +53,10 @@ The main goal is to understand sales performance, product profitability, custome
 - Defined primary and foreign keys.
 - Managed active and inactive relationships.
 
+#### Data Model
+- ![Data Model](Screenshots/Relationship.png)
+
+
 ### 5. DAX Measures & KPIs
 
 Created measures to calculate:
@@ -89,6 +93,26 @@ Created four interactive dashboards:
 - Analyzed business performance.
 - Identified important patterns and trends.
 - Provided recommendations based on the results.
+
+---
+
+## Dashboard Screenshots
+
+### 1. Overview
+
+![Overview](Screenshots/overview%20Page.png)
+
+### 2. Sales & Products
+
+![Sales & Products](Screenshots/Sales%20%26%20Products%20Page.png)
+
+### 3. Customers & Geographic
+
+![Customers & Geographic](Screenshots/Customers%20%26%20Geographic%20Page.png)
+
+### 4. Stores
+
+![Stores](Screenshots/Store%20Page.png)
 
 ---
 
